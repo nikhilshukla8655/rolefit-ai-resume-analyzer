@@ -2,6 +2,10 @@
 
 An applied AI web application that extracts structured profile signals from PDF resumes and evaluates alignment against target job descriptions—generating an ATS-style compatibility score, missing keyword insights, actionable revision recommendations, and a tailored professional summary.
 
+
+
+**Live Demo:** [Launch RoleFit on Streamlit Community Cloud](https://rolefit-ai-resume-analyzer-bcfge4yzmmfk2ldzdl77b9.streamlit.app/)
+
 ## Key Features
 
 - **PDF Document Extraction (`PyMuPDF`):** Extracts and cleans multi-page text from uploaded PDF resumes while catching empty or image-only files early.
